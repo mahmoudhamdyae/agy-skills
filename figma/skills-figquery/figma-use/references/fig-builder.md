@@ -64,6 +64,7 @@ card.text({ characters: 'Description', fontSize: 14 })
 | `$fig.component(opts?, children?)` | `SYMBOL` (main component) |
 | `$fig.page(opts?, children?)` | `PAGE` (new page node) |
 | `$fig.svg(svgString, opts?)` | Node tree parsed from SVG |
+| `$fig.svgComponent(svgString, opts?)` | Main component from SVG: converts the imported outer frame into a component without adding a wrapper. Available in Design and Slides. |
 | `$fig.instance(compRef, opts?)` | `INSTANCE` — `compRef` is a component plan node, a node ID string, OR a library asset key (`componentKey` or `componentSetKey` from `search_design_system`); the import is queued in the plan automatically. |
 
 FigJam-only types (`$fig.sticky`, `$fig.connector`, `$fig.shapeWithText`, `$fig.codeBlock`, `$fig.table`) are available when the script runs in a FigJam file; Slides-only types (`$fig.slide`, `$fig.slideRow`) are available in Slides.
@@ -203,7 +204,7 @@ $fig.text({ characters: 'Title', textStyle: headingStyle })
 
 // Existing styles work the same way
 const existing = $fig.getStyle('Brand/Secondary')
-$fig.query('FRAME[name^=Card]').set({ fills: existing })
+$fig.query('FRAME[name^="Card"]').set({ fills: existing })
 ```
 
 Properties that accept a `FigPlanStyle`: `fills` → `fillStyleId`, `strokes` → `strokeStyleId`, `effects` → `effectStyleId`, `layoutGrids` → `gridStyleId`, `textStyle` → `textStyleId`. Plain paint/effect/grid arrays in those properties still apply as direct values (no style binding).
@@ -241,7 +242,9 @@ Plan-step variable API. `$fig.varCollection(opts)` creates a new collection; `op
 | `variable.resolvedType` | `string` | `'COLOR'` / `'FLOAT'` / `'BOOLEAN'` / `'STRING'`. |
 | `variable.variable` | `Variable \| null` | `null` before `done()`, the live Figma `Variable` object after. |
 
-`opts.scopes: VariableScope[]` on variable creators controls which Figma property pickers show the variable. Specify intentionally — defaults can bind to unwanted properties. Common scopes: `['WIDTH_HEIGHT']`, `['GAP']`, `['CORNER_RADIUS']`, `['SHAPE_FILL', 'FRAME_FILL']`, `['TEXT_FILL']`, `['OPACITY']`.
+`opts.scopes: VariableScope[]` on variable creators controls which Figma property pickers show the variable. Specify intentionally — defaults can bind to unwanted properties. Common scopes: `['WIDTH_HEIGHT']`, `['GAP']`, `['CORNER_RADIUS']`, `['SHAPE_FILL', 'FRAME_FILL']`, `['TEXT_FILL']`, `['OPACITY']`. Valid values: `ALL_SCOPES`, `TEXT_CONTENT`, `CORNER_RADIUS`, `WIDTH_HEIGHT`, `GAP`, `ALL_FILLS`, `FRAME_FILL`, `SHAPE_FILL`, `TEXT_FILL`, `STROKE_COLOR`, `STROKE_FLOAT`, `EFFECT_FLOAT`, `EFFECT_COLOR`, `OPACITY`, `FONT_FAMILY`, `FONT_STYLE`, `FONT_WEIGHT`, `FONT_SIZE`, `LINE_HEIGHT`, `LETTER_SPACING`, `PARAGRAPH_SPACING`, `PARAGRAPH_INDENT`; there is no `STROKE` scope.
+
+Variable names may not contain `.`, `{`, or `}`, and no `/`-separated segment may be empty or start with `$`. Build names from decimal values without the dot: `space/0-5`, not `space/0.5`.
 
 `opts.codeSyntax: { WEB?, ANDROID?, iOS? }` links a variable to its code counterpart. Pass at creation time or via `variable.set()` afterward:
 
@@ -289,7 +292,7 @@ $fig.frame({
 })
 
 // queryResult.set works too
-$fig.query('FRAME[name^=Card]').set({ width: w })
+$fig.query('FRAME[name^="Card"]').set({ width: w })
 ```
 
 Properties that route `FigPlanNumVar` to `setBoundVariable`: any numeric-typed bindable field — `width`, `height`, `opacity`, `topLeftRadius` / `topRightRadius` / `bottomLeftRadius` / `bottomRightRadius`, `paddingLeft` / `paddingRight` / `paddingTop` / `paddingBottom`, `itemSpacing`, `counterAxisSpacing`, `strokeWeight`, `minWidth` / `maxWidth` / `minHeight` / `maxHeight`.
@@ -364,7 +367,7 @@ const button = $fig.get(BUTTON_KEY)
 $fig.instance(button, { name: 'Submit' })
 
 // CSS-like search over the current page (or a scope node)
-$fig.query('FRAME[name*=Card] TEXT').set({
+$fig.query('FRAME[name*="Card"] TEXT').set({
   fills: [{ type: 'SOLID', color: { r: 1, g: 0, b: 0 } }],
 })
 
@@ -372,7 +375,17 @@ $fig.query('FRAME[name*=Card] TEXT').set({
 $fig.query('TEXT', card)
 ```
 
-`$fig.query(selector, scope?)` returns a result object with `.length`, `.first()`, `.last()`, `.each(fn)`, `.set(props)`, `.remove()`, and `.screenshot(opts?)`. Selector syntax matches `node.query()` (see the main SKILL — types, attributes, combinators, pseudo-classes).
+`$fig.query(selector, scope?)` returns a result object with `.length`, `.first()`, `.last()`, `.each(fn)`, `.set(props)`, `.remove()`, and `.screenshot(opts?)`. It uses the same CSS-like selector syntax as `node.query()`.
+
+Quote free-form attribute values, such as layer names. Booleans, numbers, enum tokens, and IDs of the form `2:5` can stay bare. Quote IDs that contain semicolons.
+
+In the selector text, escape embedded double quotes as `\"` and backslashes as `\\`. Use a `String.raw` template to pass those escapes through JavaScript unchanged:
+
+```js
+return $fig.query(String.raw`FRAME[name="Café \"Menu\" \\Nord"]`).values(['id', 'name'])
+```
+
+For a name discovered at runtime, reuse its node ID when available or use `$fig.query('FRAME', scope).filter(n => n.name === targetName)`.
 
 ## Mutating nodes
 
@@ -402,7 +415,7 @@ The object returned by every create method has its own methods that operate on t
 | Method | Effect |
 |---|---|
 | `planNode.<create>(...)` | Any basic create method (`.frame(...)`, `.text(...)`, `.rectangle(...)`, etc.) appends as a child |
-| `planNode.svg(svgStr, opts?)` / `.instance(compRef, opts?)` | Append as a child |
+| `planNode.svg(svgStr, opts?)` / `.svgComponent(svgStr, opts?)` / `.instance(compRef, opts?)` | Append as a child; `.svgComponent` is available in Design and Slides |
 | `planNode.set(props)` | Apply props to this node |
 | `planNode.remove()` | Delete this node |
 | `planNode.clone(props?)` | Clone this node (sibling by default) |
@@ -438,14 +451,14 @@ Child-creation methods like `.text()` return the new child, not `this`, so they 
 
 ### `queryResult.screenshot(opts?)` — bulk screenshots from a query
 
-Same chainable plan-step contract as `planNode.screenshot()`, but emits one shot per matched node. Available on both `$fig.query()` and raw `node.query()` (same surface; same cap behavior).
+On a `$fig.query()` result, `.screenshot()` queues one capture per match. The captures run when the plan flushes. Await `$fig.done()` when the script needs the captures to finish before it continues.
 
 ```js
 // Canonical pattern from the eval workload — set + screenshot the matches.
-$fig.query('FRAME[name=Button]').set({ fills: brand }).screenshot()
+$fig.query('FRAME[name="Button"]').set({ fills: brand }).screenshot()
 
-// Raw plugin API works too.
-figma.currentPage.query('RECTANGLE[name^=Card-]').screenshot({ scale: 2 })
+$fig.query('RECTANGLE[name^="Card-"]').screenshot({ scale: 2 })
+await $fig.done()
 ```
 
 **Capped at 5 matches by default.** Pass `{ max: N }` to raise (or lower) the cap. Over-cap **throws** rather than silently truncating, so the agent has to make a deliberate choice: filter the result, call `.first()`, or pass `max` explicitly. Examples:
