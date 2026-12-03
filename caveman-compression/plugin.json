@@ -1,0 +1,5 @@
+{
+  "name": "caveman-compression",
+  "version": "1.0.0",
+  "description": "Lossless semantic compression for LLM contexts (wilpel/caveman-compression)"
+}
