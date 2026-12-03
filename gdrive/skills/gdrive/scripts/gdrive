@@ -58,7 +58,7 @@ if [ ! -x "$TARGET" ]; then
     echo "error: failed to download $BASE_URL/${OS}_${ARCH}/$TOOL" >&2
     exit 1
   fi
-  chmod +x "$TMP"
+  [ -x "$TMP" ] || chmod +x "$TMP"
   mv -f "$TMP" "$TARGET"
 fi
 

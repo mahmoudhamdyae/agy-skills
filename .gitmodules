@@ -1,3 +1,6 @@
 [submodule "egm"]
 	path = egm
 	url = https://github.com/google/elephant-goldfish-model.git
+[submodule "ponytail"]
+	path = ponytail
+	url = https://github.com/DietrichGebert/ponytail.git

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Launcher: installs the pinned CLI build for this machine on first use, then runs it.
 TOOL=gdocs
-CLI_VERSION=986250228
+CLI_VERSION=999922155
 BASE_URL=https://storage.googleapis.com/antigravity-public/plugin/cli/$CLI_VERSION
 # --- shared launcher logic; keep identical across plugins ---
 set -eu
@@ -58,7 +58,7 @@ if [ ! -x "$TARGET" ]; then
     echo "error: failed to download $BASE_URL/${OS}_${ARCH}/$TOOL" >&2
     exit 1
   fi
-  chmod +x "$TMP"
+  [ -x "$TMP" ] || chmod +x "$TMP"
   mv -f "$TMP" "$TARGET"
 fi
 
