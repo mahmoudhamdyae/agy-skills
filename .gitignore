@@ -4,6 +4,11 @@ Thumbs.db
 *.log
 *.swp
 *~
+.migrated
+
+# Local config & session state
+config.json
+projects/
 
 # Build artifacts & caches
 __pycache__/

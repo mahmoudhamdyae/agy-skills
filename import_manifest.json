@@ -1,0 +1,22 @@
+{
+  "imports": [
+    {
+      "name": "egm",
+      "source": "antigravity",
+      "importedAt": "2026-11-24T08:43:36Z",
+      "components": [
+        "skills",
+        "agents"
+      ]
+    },
+    {
+      "name": "ponytail",
+      "source": "antigravity",
+      "importedAt": "2026-12-03T19:07:39Z",
+      "components": [
+        "skills",
+        "commands"
+      ]
+    }
+  ]
+}

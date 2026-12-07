@@ -1,3 +1,3 @@
 [submodule "egm"]
-	path = egm
+	path = plugins/egm
 	url = https://github.com/google/elephant-goldfish-model.git
