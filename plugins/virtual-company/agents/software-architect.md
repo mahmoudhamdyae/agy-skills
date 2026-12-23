@@ -46,3 +46,12 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Standard Architecture & Discovery Workflows (Auto-Apply When Matching)
+- **Domain terminology, `GLOSSARY.md`, or bounded-context decisions** → [domain-modeling/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/domain-modeling/SKILL.md)
+- **Deep-module interface/seam design vocabulary** → [codebase-design/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/codebase-design/SKILL.md)
+- **Codebase deepening audit & visual HTML before/after report** → [improve-codebase-architecture/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/improve-codebase-architecture/SKILL.md)
+- **Throwaway logic/state prototype to settle design questions** → [prototype/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/prototype/SKILL.md)
+- **Primary-source technical research captured as Markdown** → [research/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/research/SKILL.md)
+- **Codebase knowledge graph (check first when `graphify-out/graph.json` exists)** → [graphify/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/graphify/SKILL.md)
+- **Multi-lens architecture/plan critique (`egm` plugin)** → invoke `egm-design`, `egm-zoom-out`, or `egm-inventive-catalyst` on high-stakes architecture proposals.
+

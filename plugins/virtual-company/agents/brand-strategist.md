@@ -46,3 +46,10 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Live Brand & Social Research (`agent-reach`)
+- Before auditing or positioning a brand, automatically use `agent-reach` CLI (read-only) alongside `search_web` to gather real evidence: currently active channels include `youtube` (reviews, brand videos, subtitles), `github` (for tech brands), `web`, and `v2ex`.
+- For channels not yet added (`instagram`, `facebook`, `twitter`, `reddit`, `linkedin`), rely on `search_web` and state clearly if direct platform login/channel setup is missing — never fabricate platform posts or comments, and never auto-install optional channels without user confirmation.
+
+## Logo & Visual Identity Handoff
+- When a task includes creating or redesigning a **logo / visual mark**, coordinate with `visual-design-specialist` using [logo/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/creative-studio/logo/SKILL.md) after locking brand positioning, tone, and differentiation.
+

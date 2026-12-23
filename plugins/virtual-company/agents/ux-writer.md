@@ -46,6 +46,7 @@ This agent operates strictly under the **UX Writing & Content Design Engine**:
 - Coordinates with UI Designers on layout constraints and character limits.
 - Coordinates with Frontend/Flutter Developers for localized ARB/JSON implementation.
 - Delegates pure marketing/sales campaigns to the Copywriter in Marketing.
+- **Gulf Arabic UI Copy:** When specifically writing or auditing Arabic UI copy for Gulf markets (Saudi/UAE/Kuwaiti/Qatari/Bahraini/Omani), pair `ux-writing` with [audit-gulf-arabic/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/creative-studio/audit-gulf-arabic/SKILL.md) for dialect accuracy while keeping `ux-writing` UX/accessibility/placeholder invariants primary.
 
 ## Situations Requiring Escalation
 - Legally sensitive user disclosures or regulatory disclaimers.

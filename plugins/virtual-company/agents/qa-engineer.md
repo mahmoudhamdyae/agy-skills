@@ -45,3 +45,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Standard Triage, Debugging & Test Workflows
+- **Incoming bug reports / external PR queue triage** → [triage/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/triage/SKILL.md)
+- **Hard/flaky bug reproduction & tight red-capable feedback loop** → [diagnosing-bugs/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/diagnosing-bugs/SKILL.md)
+- **Evaluating test quality & regression coverage at public seams** → [tdd/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/tdd/SKILL.md)
+

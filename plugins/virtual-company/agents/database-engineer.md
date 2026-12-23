@@ -46,3 +46,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed Database Workflows
+- **Eloquent / Laravel Query Optimization:** [optimize-queries/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/optimize-queries/SKILL.md)
+- **Migrations & Schema Safety:** Check migration compatibility before destructive changes (always require explicit user approval for drops/irreversible migrations).
+- **Analytics Read Queries:** Coordinate with `data-analyst` on funnels/cohorts/reporting indexes.
+

@@ -19,9 +19,11 @@
    - Runs verification, tests, and linter validation
                │
                ▼
-   [Phase 4: Quality Review Gate]
-   - Department Lead checks completeness & quality
-   - QA / Security review for high-impact deliverables
+   [Phase 4: Automated Review Pipeline & Quality Gate]
+   - Code tasks (any stack): skip-checker -> parallel reviewers
+     (bug, simplicity, convention, + security if relevant)
+     -> blind issue-validator -> verify-audit -> fix & re-verify
+   - Non-code tasks: Department Lead / QA domain verification
                │
                ▼
    [Phase 5: CEO Synthesis & Executive Delivery]

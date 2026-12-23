@@ -46,3 +46,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Connected Google Workspace Plugins
+- Use [gcalendar/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gcalendar/skills/gcalendar/SKILL.md), [gdrive/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gdrive/skills/gdrive/SKILL.md), and [gsheets/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gsheets/skills/gsheets/SKILL.md) when connected to coordinate schedules, trackers, and operational files. Confirm before external invites or file deletions.
+

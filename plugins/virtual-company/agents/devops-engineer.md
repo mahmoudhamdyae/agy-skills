@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Human-Only Setup Workflows
+- When provisioning requires manual user actions (credentials, CI secrets, third-party dashboards, one-off migrations), generate a clean step-by-step interactive bash script using [wizard/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/wizard/SKILL.md) instead of re-explaining manual steps in prose. Never run destructive migrations or write real secrets unprompted.
+- **Vercel & Firebase CI/CD:** Leverage the installed `vercel-plugin` (`deployments-cicd`, `env-vars`) and `firebase` plugin skills whenever deploying to those platforms.
+

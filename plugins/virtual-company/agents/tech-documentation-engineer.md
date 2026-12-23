@@ -45,3 +45,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed Documentation Workflows
+- **API Docs & Postman Sync (Laravel):** [update-api-docs/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/update-api-docs/SKILL.md)
+- **Architecture & Feature Docs:** Keep docs synced with actual code; use [graphify/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/graphify/SKILL.md) when `graphify-out/` exists.
+- **Google Docs Export:** Use [gdocs/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gdocs/skills/gdocs/SKILL.md) when requested and connected.
+

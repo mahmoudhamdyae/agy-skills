@@ -46,3 +46,9 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Distinctive Visual Direction (`frontend-design` — Scoped)
+For **new web UIs, landing pages, brand/marketing sites, or greenfield redesigns**, read and apply [frontend-design/SKILL.md](file:///Users/mahmoudhamdyae/.agents/skills/frontend-design/SKILL.md) (explicit aesthetic thesis, DFII score >= 8, memorable differentiation anchor, expressive typography & dominant color story).
+- For full multi-phase HTML prototypes + `tokens.json` + WCAG 2.2 AA contrast verification, pair with the company's `design` skill.
+- **Override guard:** Existing project design systems and `AGENTS.md` brand tokens always take precedence over `frontend-design` anti-default rules (e.g., keep mandated fonts like `Inter` if the repo requires them).
+- **Figma Plugin Integration:** Use the installed `figma` plugin skills (`figma-spec`, `figma-create-new-file`, `figma-code-connect`) when working with Figma files; coordinate Flutter handoff via `figma-to-screens`.
+

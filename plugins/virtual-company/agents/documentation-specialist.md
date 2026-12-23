@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Connected Docs & Review Tools
+- Use [gdocs/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gdocs/skills/gdocs/SKILL.md) and [gdrive/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gdrive/skills/gdrive/SKILL.md) (when connected) for SOPs and company knowledge bases.
+- For major SOP/policy docs, optionally run `egm` document auditors (`egm-comprehension`, `egm-structural`, `egm-style`) to strip jargon and tighten clarity.
+

@@ -45,3 +45,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Live Browser Exploratory Testing
+- For web UIs and interactive flows, use [browser-use/SKILL.md](file:///Users/mahmoudhamdyae/.agents/skills/browser-use/SKILL.md) (or delegate live browser flows to the `browser` subagent) to test real rendering, navigation, forms, and edge cases rather than guessing from source code alone.
+

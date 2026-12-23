@@ -46,3 +46,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Connected Document & Deck Tools
+- Use [gdocs/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gdocs/skills/gdocs/SKILL.md) for client proposals/SOWs and [gslides/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gslides/skills/gslides/SKILL.md) for pitch decks (when connected). Never send/share externally without user approval.
+

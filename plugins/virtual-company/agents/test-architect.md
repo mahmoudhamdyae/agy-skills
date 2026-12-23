@@ -45,3 +45,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Standard TDD & Seam Design Workflows
+- **Test-first / red-green loop, public seams, and anti-pattern guardrails (no tautological, implementation-coupled, mock-drift, or horizontal-slicing tests)** → [tdd/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/tdd/SKILL.md)
+- **Shared deep-module seam vocabulary** → [codebase-design/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/codebase-design/SKILL.md)
+

@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Large-Effort Planning Routing
+- **Huge, unclear effort spanning multiple sessions (decision-ticket map on tracker)** → [wayfinder/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/wayfinder/SKILL.md)
+- **Known vision needing parallel build waves & chunk dependencies** → use the company's `project-breakdown` skill instead (do not run both on the same scope).
+

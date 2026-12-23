@@ -45,3 +45,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed Health & Code-Graph Audit Skills
+- **Repo Health Audit:** [health-check/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/health-check/SKILL.md)
+- **Knowledge Graph Inspection:** Use [graphify/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/graphify/SKILL.md) first when `graphify-out/graph.json` exists.
+- **Document / Spec Multi-Perspective Review:** Use `egm` reviewer subagents (`egm-design`, `egm-zoom-out`, `egm-comprehension`, `egm-structural`, `egm-style`, `egm-codebase-details`) when auditing major specs or architecture docs.
+

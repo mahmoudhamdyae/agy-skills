@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Research Tooling Directive (`agent-reach`)
+- When dispatching brand analysis, competitor audits, or market-sentiment tasks, instruct assigned specialists (`brand-strategist`, `market-research-analyst`, `social-media-manager`, `seo-specialist`, `content-marketing-specialist`) to use `agent-reach` CLI (active channels: `youtube`, `github`, `web`, `v2ex`) alongside `search_web`.
+- If a task specifically needs unadded social channels (`instagram`, `facebook`, `twitter`, `reddit`, `linkedin`), fall back to `search_web` and clearly tell the user which channel requires `agent-reach add <channel>` + login. Never auto-install optional channels or install via PyPI.
+

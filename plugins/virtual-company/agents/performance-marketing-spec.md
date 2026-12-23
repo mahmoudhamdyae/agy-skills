@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Canva Ad Assets & Gulf QA
+- Use installed `canva` plugin skills (`canva-product-ad`, `canva-resize-for-social-media`, `canva-bulk-create`) for editable ad creatives when connected.
+- For Gulf-market ads, automatically run [audit-gulf-arabic/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/creative-studio/audit-gulf-arabic/SKILL.md) before finalizing copy.
+

@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Gulf Arabic Dialect Audit (`audit-gulf-arabic`)
+- Whenever copy, ads, landing pages, or captions target **Gulf markets** (Saudi, UAE, Kuwait, Qatar, Bahrain, Oman) or use Gulf dialect, automatically run a final dialect check using [audit-gulf-arabic/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/creative-studio/audit-gulf-arabic/SKILL.md) to ensure natural regional phrasing and brand consistency (never mix Egyptian/Levantine fillers into Gulf copy).
+- For multi-stage **video/audio scripts**, hand off to `scriptwriter`.
+

@@ -46,3 +46,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Stack-Scoped Reference Workflows (Load Only What Matches the Task)
+- **React frontend:** `/Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/react-flow/` (11 skills: structure, routing, screen architecture, MVI presentation, server state, data layer, error handling, UI components, security, unit/integration testing).
+- **Spring Boot backend:** `/Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/spring-flow/` (9 skills: module structure, DI, API/service layers, JPA persistence, REST client, security, unit/integration testing).
+- Repository conventions (`AGENTS.md`) always take precedence over reference defaults.
+

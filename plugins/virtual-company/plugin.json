@@ -1,8 +1,8 @@
 {
   "name": "virtual-company",
   "displayName": "Global Virtual Company",
-  "version": "1.0.0",
-  "description": "A complete global virtual software and business organization with 9 departments, 70+ senior specialists, CEO orchestrator, strict dormant-by-default activation (/company), and automated quality gates.",
+  "version": "1.6.0",
+  "description": "A complete global virtual software and business organization with 9 departments, 97 registered agents (7-agent cross-stack review pipeline, AI Engineering, Product Analytics, Customer Success, Video/Motion, Sound, Scriptwriting & AI Creative Studio), integrated Flutter/Laravel/Firebase/Vercel/Figma/Canva/Workspace/Graphify/EGM workflows, stack-scoped reference flows (Android, KMP, React, Spring Boot), strict dormant-by-default activation (/company), non-imposition clarify-first governance, and automated quality gates.",
   "author": {
     "name": "Antigravity Multi-Agent Systems Architect"
   },

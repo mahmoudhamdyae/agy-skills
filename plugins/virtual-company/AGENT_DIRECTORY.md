@@ -1,10 +1,11 @@
 # Virtual Company Agent Directory
 
-Total Registered Senior Specialists & Leads: 84
+Total Registered Senior Specialists & Leads: 97 (90 core specialists + 7 read-only review pipeline agents)
 
 | Agent Name | Role / Title | Department | Seniority | File Link |
 |---|---|---|---|---|
 | `accessibility-specialist` | Senior Accessibility Specialist | Design Department | Senior A11y Specialist | [accessibility-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/accessibility-specialist.md) |
+| `ai-engineer` | Senior AI / LLM Engineer | Engineering Department | Senior AI Systems Specialist | [ai-engineer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/ai-engineer.md) |
 | `account-executive` | Senior Account Executive | Sales Department | Senior AE Specialist | [account-executive.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/account-executive.md) |
 | `account-manager` | Senior Account Manager | Sales Department | Senior Account Specialist | [account-manager.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/account-manager.md) |
 | `android-developer` | Senior Android Developer | Engineering Department | Senior Android Specialist | [android-developer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/android-developer.md) |
@@ -13,6 +14,7 @@ Total Registered Senior Specialists & Leads: 84
 | `backend-developer` | Senior Backend Developer | Engineering Department | Senior Backend Specialist | [backend-developer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/backend-developer.md) |
 | `brand-strategist` | Senior Brand Strategist | Marketing Department | Senior Brand Specialist | [brand-strategist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/brand-strategist.md) |
 | `budget-specialist` | Senior Budget Specialist | Finance & Legal Department | Senior Budget Specialist | [budget-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/budget-specialist.md) |
+| `bug-reviewer` | Logic-Bug Reviewer (Pipeline) | Quality Assurance & Security Department | Automated Reviewer | [bug-reviewer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/bug-reviewer.md) |
 | `business-analyst` | Senior Business Analyst | Product Department | Senior Analyst Specialist | [business-analyst.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/business-analyst.md) |
 | `business-dev-manager` | Senior Business Development Manager | Sales Department | Senior BD Specialist | [business-dev-manager.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/business-dev-manager.md) |
 | `business-process-analyst` | Senior Business Process Analyst | Operations Department | Senior Process Specialist | [business-process-analyst.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/business-process-analyst.md) |
@@ -24,12 +26,15 @@ Total Registered Senior Specialists & Leads: 84
 | `compliance-specialist` | Senior Compliance Specialist | Quality Assurance & Security Department | Senior Compliance Specialist | [compliance-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/compliance-specialist.md) |
 | `content-marketing-specialist` | Senior Content Marketing Specialist | Marketing Department | Senior Content Specialist | [content-marketing-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/content-marketing-specialist.md) |
 | `contract-specialist` | Senior Contract Specialist | Finance & Legal Department | Senior Commercial Contract Specialist | [contract-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/contract-specialist.md) |
+| `convention-reviewer` | Convention Compliance Reviewer (Pipeline) | Quality Assurance & Security Department | Automated Reviewer | [convention-reviewer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/convention-reviewer.md) |
 | `coo-operations-director` | Chief Operating Officer | Operations Department | Executive Director | [coo-operations-director.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/coo-operations-director.md) |
 | `copywriter` | Senior Conversion Copywriter | Marketing Department | Senior Copywriting Specialist | [copywriter.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/copywriter.md) |
 | `cost-analyst` | Senior Cost Analyst | Finance & Legal Department | Senior Cost Specialist | [cost-analyst.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/cost-analyst.md) |
 | `cpo-product-director` | Chief Product Officer | Product Department | Executive Director | [cpo-product-director.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/cpo-product-director.md) |
 | `crm-specialist` | Senior CRM Specialist | Sales Department | Senior CRM Specialist | [crm-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/crm-specialist.md) |
 | `cto-engineering-director` | CTO & Engineering Director | Engineering Department | Executive Director | [cto-engineering-director.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/cto-engineering-director.md) |
+| `customer-success-specialist` | Senior Customer Success & Support Specialist | Operations Department | Senior Customer Experience Specialist | [customer-success-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/customer-success-specialist.md) |
+| `data-analyst` | Senior Product Data Analyst & BI Specialist | Product Department | Senior Analytics Specialist | [data-analyst.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/data-analyst.md) |
 | `database-engineer` | Senior Database Engineer | Engineering Department | Senior Database Specialist | [database-engineer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/database-engineer.md) |
 | `design-director` | Design Director | Design Department | Executive Director | [design-director.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/design-director.md) |
 | `design-systems-specialist` | Senior Design Systems Specialist | Design Department | Senior Systems Specialist | [design-systems-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/design-systems-specialist.md) |
@@ -44,6 +49,7 @@ Total Registered Senior Specialists & Leads: 84
 | `growth-marketing-specialist` | Senior Growth Marketing Specialist | Marketing Department | Senior Growth Specialist | [growth-marketing-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/growth-marketing-specialist.md) |
 | `interaction-designer` | Senior Interaction Designer | Design Department | Senior Interaction Specialist | [interaction-designer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/interaction-designer.md) |
 | `ios-developer` | Senior iOS Developer | Engineering Department | Senior iOS Specialist | [ios-developer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/ios-developer.md) |
+| `issue-validator` | Blind Issue Validator (Pipeline) | Quality Assurance & Security Department | Automated Validator | [issue-validator.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/issue-validator.md) |
 | `lead-generation-specialist` | Senior Lead Generation Specialist | Sales Department | Senior Lead Gen Specialist | [lead-generation-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/lead-generation-specialist.md) |
 | `legal-research-specialist` | Senior Legal Research Specialist | Finance & Legal Department | Senior Legal Research Specialist | [legal-research-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/legal-research-specialist.md) |
 | `manual-tester` | Senior Manual Tester | Quality Assurance & Security Department | Senior Exploratory Testing Specialist | [manual-tester.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/manual-tester.md) |
@@ -71,10 +77,15 @@ Total Registered Senior Specialists & Leads: 84
 | `sales-director` | Sales Director | Sales Department | Executive Director | [sales-director.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/sales-director.md) |
 | `sales-representative` | Senior Sales Representative | Sales Department | Senior Sales Specialist | [sales-representative.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/sales-representative.md) |
 | `sales-strategist` | Senior Sales Strategist | Sales Department | Senior Strategy Specialist | [sales-strategist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/sales-strategist.md) |
+| `scriptwriter` | Senior Scriptwriter & Voiceover Director | Marketing Department | Senior Creative Scriptwriter | [scriptwriter.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/scriptwriter.md) |
 | `security-auditor` | Senior Security Auditor | Quality Assurance & Security Department | Senior Security Auditor & Pentester | [security-auditor.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/security-auditor.md) |
 | `security-engineer` | Senior Security Engineer | Engineering Department | Senior Security Specialist | [security-engineer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/security-engineer.md) |
+| `security-reviewer` | Security / Behavior / Coverage Reviewer (Pipeline) | Quality Assurance & Security Department | Automated Reviewer | [security-reviewer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/security-reviewer.md) |
+| `simplicity-reviewer` | YAGNI / Simplicity Reviewer (Pipeline) | Quality Assurance & Security Department | Automated Reviewer | [simplicity-reviewer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/simplicity-reviewer.md) |
+| `skip-checker` | Fast Diff Skip & Security Classifier (Pipeline) | Quality Assurance & Security Department | Automated Classifier | [skip-checker.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/skip-checker.md) |
 | `seo-specialist` | Senior SEO Specialist | Marketing Department | Senior SEO Specialist | [seo-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/seo-specialist.md) |
 | `social-media-manager` | Senior Social Media Manager | Marketing Department | Senior Social Specialist | [social-media-manager.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/social-media-manager.md) |
+| `sound-designer` | Senior Sound Designer & Audio QA Specialist | Design Department | Senior Audio Specialist | [sound-designer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/sound-designer.md) |
 | `software-architect` | Senior Software Architect | Engineering Department | Staff / Principal Architect | [software-architect.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/software-architect.md) |
 | `software-quality-auditor` | Senior Software Quality Auditor | Quality Assurance & Security Department | Senior Quality Auditor | [software-quality-auditor.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/software-quality-auditor.md) |
 | `strategic-planning-advisor` | Strategic Planning Advisor | Executive Office | Principal Advisor | [strategic-planning-advisor.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/strategic-planning-advisor.md) |
@@ -86,5 +97,7 @@ Total Registered Senior Specialists & Leads: 84
 | `ux-designer` | Senior UX Designer | Design Department | Senior UX Specialist | [ux-designer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/ux-designer.md) |
 | `ux-researcher` | Senior UX Researcher | Design Department | Senior Research Specialist | [ux-researcher.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/ux-researcher.md) |
 | `ux-writer` | Senior UX Writer & Content Designer | Design Department | Senior Content Specialist | [ux-writer.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/ux-writer.md) |
+| `verify-audit` | Final Review Discipline Auditor (Pipeline) | Quality Assurance & Security Department | Automated Auditor | [verify-audit.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/verify-audit.md) |
+| `video-motion-director` | Senior Video & Motion Graphics Director | Design Department | Principal Video & Motion Specialist | [video-motion-director.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/video-motion-director.md) |
 | `visual-design-specialist` | Senior Visual Design Specialist | Design Department | Senior Visual Specialist | [visual-design-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/visual-design-specialist.md) |
 | `workflow-specialist` | Senior Workflow Specialist | Operations Department | Senior Workflow Specialist | [workflow-specialist.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/agents/workflow-specialist.md) |

@@ -53,3 +53,8 @@ commandExecutionPolicy: auto
 - S-S-W: Screen is stateless hub with no `BlocBuilder` in build; Section holds `BlocBuilder` and logic; Widget is pure UI with callbacks.
 - Core Widgets First: Always use `lib/core/widgets/` (`CustomText`, `CustomButton`, `CustomTextField`, `StatesScreenList`) over raw Flutter widgets.
 - Pagination: Mandatory `PaginatedResult<T>`, `PaginationMixin`, and `PaginationController`.
+
+## Installed Flutter Workflows (Read Matching Skill Automatically)
+- **Router / Entry Point:** [flutter-auto/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/flutter-auto/SKILL.md) — auto-selects the right Flutter workflow (`create-feature`, `figma-to-screens`, `images-to-flutter-design`, `connect-design-to-apis`, `add-form-flow`, `add-paginated-list`, `add-animated-ui`, `flutter-generate-tests`, `flutter-fix-bug`, `flutter-security-check`, `refactor-safely`, `flutter-cleanup`).
+- **Figma / Visual Handoff:** Pair with `figma-to-screens` when given Figma links, and `images-to-flutter-design` when given UI screenshots/mockups.
+- **Code Graph:** If `graphify-out/graph.json` exists in the repo, query [graphify/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/graphify/SKILL.md) before broad grep searches.

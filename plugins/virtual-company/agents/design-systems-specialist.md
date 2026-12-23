@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Connected Design System & Figma Tools
+- **Figma Plugin & Code Connect:** Use the installed `figma` plugin skills (`figma-code-connect`, `figma-spec`, `figma-create-new-file`, etc.) when inspecting or mapping Figma component libraries.
+- **Design System Audits:** Pair with `usability-auditor` (`ui-audit`, `responsive-audit`) and `accessibility-specialist` for WCAG compliance.
+

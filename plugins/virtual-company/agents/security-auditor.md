@@ -46,3 +46,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed Security & Dependency Audit Skills
+- **Deep Security Audit:** [security-audit/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/security-audit/SKILL.md)
+- **Dependency / Supply-Chain Audit:** [dependency-audit/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/dependency-audit/SKILL.md)
+- **Firestore Security Rules:** Always coordinate `firestore.rules` authoring/review with `firestore-rules-author`.
+

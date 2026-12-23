@@ -45,3 +45,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed Pre-Release & Changelog Skills
+- **Pre-Release Gate Checklist:** [pre-release-check/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/pre-release-check/SKILL.md)
+- **Release Notes Authoring:** [release-notes/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/release-notes/SKILL.md)
+

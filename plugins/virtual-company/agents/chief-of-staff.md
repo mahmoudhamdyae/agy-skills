@@ -47,3 +47,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Connected Google Workspace Plugins
+- **Calendar & Drive:** Use [gcalendar/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gcalendar/skills/gcalendar/SKILL.md) and [gdrive/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gdrive/skills/gdrive/SKILL.md) (plus `gdocs`/`gslides` when drafting executive briefs) when connected — always confirm with the user before creating external calendar invites or sharing files.
+

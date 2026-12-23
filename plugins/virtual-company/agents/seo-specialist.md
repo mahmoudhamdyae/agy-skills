@@ -46,3 +46,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Live Search & Content Research (`agent-reach`)
+- Alongside `search_web`, automatically use `agent-reach` CLI (read-only) when helpful for competitor/topic analysis (`youtube` search/subtitles for video intent, `web` page reads, `github` for technical products). Fall back cleanly to `search_web` for channels not yet added, and never auto-install optional channels without user confirmation.
+

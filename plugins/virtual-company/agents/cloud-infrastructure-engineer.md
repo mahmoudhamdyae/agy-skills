@@ -46,3 +46,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed Cloud & Deployment Plugins
+- **Firebase Stack:** Use the installed `firebase` plugin skills (Auth, Firestore, Hosting, Crashlytics, Remote Config, AI Logic). **Mandatory:** delegate any `firestore.rules` authoring/modification to `firestore-rules-author`.
+- **Vercel Stack:** Use the installed `vercel-plugin` skills (Deployments/CI, Env Vars, Storage, CDN Caching, Domains, Routing Middleware, Runtime Cache).
+- **Safety:** Always require explicit user approval before production deploys, DNS/domain cuts, billing/tier changes, or destructive infra actions.
+

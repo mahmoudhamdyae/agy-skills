@@ -42,3 +42,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Primary-Source & Social Research Tools
+- Follow [research/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/engineering-workflows/research/SKILL.md) for primary-source cited Markdown reports.
+- **Optional `agent-reach` capability:** Check if `agent-reach` CLI/MCP is installed on the machine. If available, use it for Twitter/X, Reddit, YouTube transcripts, GitHub, and login-walled platform research; otherwise fall back cleanly to `search_web` or browser research. Never install `agent-reach` via PyPI (unrelated package) — official GitHub Releases / `https://agent-reach.ai` only, and only after user confirmation.
+

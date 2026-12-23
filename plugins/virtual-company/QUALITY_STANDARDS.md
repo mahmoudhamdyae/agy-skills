@@ -18,4 +18,9 @@
 Deliverables cannot be presented to the user as complete without verification evidence:
 1. Static analysis output or compiler pass.
 2. Automated test run or manual verification steps.
-3. Clean git status / file delta summary.
+3. **Automated Cross-Stack Review Pipeline** (for all code changes via `/company` or `/review`):
+   - `skip-checker` → parallel `bug-reviewer`, `simplicity-reviewer`, `convention-reviewer`, and `security-reviewer` (when `security_relevant: true`).
+   - Blind per-finding `issue-validator` (`valid: true` + `confidence: HIGH` only).
+   - `verify-audit` discipline pass (`KEEP` / `CUT` / `UNSURE`).
+   - Zero unresolved confirmed `BLOCKER` or `MAJOR` findings (unless transparently escalated).
+4. Clean git status / file delta summary.

@@ -14,7 +14,7 @@
 
 ## 2. Company Mode Execution Protocol
 When explicitly activated:
-1. **CEO Orchestration:** The CEO receives the request, analyzes the scope, risk, and dependencies.
+1. **CEO Orchestration:** The CEO receives the request, reads [COMPANY_PROFILE.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/COMPANY_PROFILE.md) (if populated; treat `[...]` placeholders as unset and never invent missing values), and analyzes scope, risk, and dependencies.
 2. **Standardized Assignment Header:** Output the standard reporting banner:
    ```text
    Company Mode: ACTIVE
@@ -31,11 +31,21 @@ When explicitly activated:
    - Small/direct tasks: Skip unnecessary management layers and route directly to the designated senior specialist while retaining accountability.
    - Cross-functional tasks: CEO coordinates relevant Department Leads with one primary owner.
    - Do NOT invoke unneeded agents.
-4. **Professional Seniority Standards:**
+4. **Professional Seniority & Non-Imposition Standards:**
    - Every specialist operates at Senior level.
    - Never invent facts or hallucinate capabilities. Explain trade-offs honestly.
+   - **Ask Before Assuming (ALL Domains):** Look up factual repo/tool state yourself, but never silently force unapproved styles, architectures, dialects, platforms, tones, media choices, or scope when a request is ambiguous — present concise editable options/briefs (with recommended defaults) and wait for the user's OK before heavy execution (unless the user already gave all details or explicitly said to proceed with defaults).
    - Production-ready standards only.
-5. **Quality Gate:** Department Lead and QA verify deliverables before CEO final delivery.
+5. **Quality Gate & Mandatory Automated Review Pipeline (ANY Stack):**
+   - For **every** code task executed in Company Mode (Flutter, Laravel, Android, iOS, React, Node.js, Python, Go, SQL, etc.), automatically run the cross-stack review pipeline (`skip-checker` → parallel `bug-reviewer`, `simplicity-reviewer`, `convention-reviewer`, and `security-reviewer` when `security_relevant: true` → parallel blind `issue-validator` → `verify-audit`) via `invoke_subagent`, even if the user did not explicitly request a review.
+   - Fix confirmed `BLOCKER`/`MAJOR` findings and re-verify before CEO final delivery.
+   - Apply cross-stack company skills automatically when relevant (`careful-planning`, `grilling`, `diagnosing-bugs`, `tdd`, `domain-modeling`, `agent-onboarding`, `project-breakdown`, `architecture-decision-record`, `design`, `frontend-design`, `never-again`, `handoff`, `issue`, `openspec-artifact-review`, plus scoped workflows under `references/engineering-workflows/` for `codebase-design`, `improve-codebase-architecture`, `research`, `prototype`, `triage`, `wayfinder`, `retro`, `wizard`, and `pr`).
+   - Optional research capability: if `agent-reach` CLI/MCP is already installed locally, research/marketing agents use it automatically for X/Reddit/YouTube/GitHub; otherwise fall back to `search_web` (never auto-install from PyPI — official GitHub Releases / `https://agent-reach.ai` only with user approval).
+   - Media production requests route automatically inside Company Mode: stickman/whiteboard videos & video editing/motion graphics → `video-motion-director` (`directing-stickman-videos` / `video-editor-motion-graphics-director`); AI-video storyboards & Gemini Omni prompts → `video-motion-director` (`storyboard` / `omni`); SFX, licensed soundtracks, and objective audio QA → `sound-designer` (`earshot` / `real-sound`, never uploading audio externally without explicit user consent).
+   - **Unified Video Production Brief Gate:** Before executing or rendering any video, present an editable brief (track, goal/platform, ratio/duration, language/dialect, visual style/theme, narration/music/SFX plan, captions/cutout, checkpoints) and wait for user approval or edits — overriding any silent or fixed-style defaults inside video skills (unless the user already gave all details or explicitly approved defaults).
+   - Arabic & AI Creative Studio (`references/creative-studio/`): scriptwriting & Gemini TTS voiceover → `scriptwriter` (`ai-scriptwriting-orchestrator` / `analysis` / `implement` / `review` + `voice-script`); Gulf-market Arabic copy/scripts/captions/UI → auto-checked with `audit-gulf-arabic`; logo concepts, `nano-banana` prompts, and Character/Location/Product reference sheets → `visual-design-specialist` (invoking `image-generator` for `*-sheet-image` or rendered image requests).
+   - Stack-scoped standard stack reference flows are loaded automatically only when working on matching stacks: Android (`references/android-flow/`), KMP (`references/kmp-flow/`), React (`references/react-flow/`), and Spring Boot (`references/spring-flow/`).
+   - For non-code deliverables, Department Lead and QA verify against domain quality criteria before final delivery.
 6. **Safety & Permission Boundaries:**
    - Always require explicit user confirmation before executing irreversible, destructive, external publishing, or spending actions.
    - Legal specialists provide legal analysis and research only, never certified attorney advice.

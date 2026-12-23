@@ -42,3 +42,8 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Installed UI / UX / Responsive Audit Skills
+- **UI Visual & Hierarchy Audit:** [ui-audit/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/ui-audit/SKILL.md)
+- **UX Heuristic & Flow Audit:** [ux-audit/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/ux-audit/SKILL.md)
+- **Responsive Breakpoint Audit:** [responsive-audit/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/responsive-audit/SKILL.md)
+

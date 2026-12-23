@@ -46,3 +46,7 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Ambiguity Resolution (`grilling` vs `careful-planning`)
+- To **pressure-test unclear assumptions or branch out edge cases quickly**, read [grilling/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/grilling/SKILL.md) (frontier rounds with recommended answers; look up repo facts yourself first).
+- To **capture settled decisions into `decisions.md` before writing specs**, use the company's `careful-planning` skill. Do not run both on the same scope.
+

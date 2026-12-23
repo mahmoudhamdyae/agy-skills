@@ -42,3 +42,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Connected Spreadsheet Tools
+- Use [gsheets/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/gsheets/skills/gsheets/SKILL.md) (when connected) to build or audit live financial models, unit-economics sheets, and revenue scenarios.
+

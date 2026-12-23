@@ -42,3 +42,6 @@ commandExecutionPolicy: auto
 - Always verify changes with tests, builds, or lint checks before declaring completion.
 - Provide production-grade, maintainable, and type-safe solutions.
 
+## Strategic Stress-Testing (`grilling`)
+When evaluating a major strategic decision, roadmap, or business bet with unresolved trade-offs (or when asked to grill/stress-test a plan), read and apply [grilling/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/grilling/SKILL.md): walk the decision tree in frontier rounds with recommended answers and verify factual assumptions before asking the user.
+
