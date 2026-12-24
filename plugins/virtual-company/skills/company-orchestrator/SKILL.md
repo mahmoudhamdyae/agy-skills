@@ -32,6 +32,7 @@ Apply automatically inside Company Mode when the task matches:
 - `video-editor-motion-graphics-director` — Talking-head/screen-recording/audio-only Reels, Shorts & Long-form motion graphics (routed to `video-motion-director`).
 - `earshot` — Procedural/learned SFX kits & objective audio listening/QA (routed to `sound-designer`).
 - `real-sound` — Licensed real-recording soundtracks, licence audit & 5-critic mix pipeline (routed to `sound-designer`).
+- `ai-video-pipeline` — Mandatory end-to-end AI video workflow (idea → brief → Pinterest refs → Sheets → Keyframes/Match-Cut QC → Omni → Gemini 3.8 TTS → `earshot` SFX → Chrome End Card → `ffmpeg` auto-assembly; routed to `video-motion-director` + `sound-designer`).
 - `references/creative-studio/` — 16 Arabic & AI creative production skills: `ai-scriptwriting-*` + `voice-script` (`scriptwriter`), `audit-gulf-arabic` (Marketing/UX Gulf content QA), `nano-banana` + `logo` + `character`/`location`/`product` sheets (`visual-design-specialist`, invoking `image-generator` for `*-image`), and `storyboard` + `omni` (`video-motion-director`).
 - `openspec-artifact-review` / `openspec-artifact-review-light` — Pre-implementation spec review.
 - `never-again` — Convert review feedback into deterministic checks/rules (asks OK first).

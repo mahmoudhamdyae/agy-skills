@@ -40,7 +40,7 @@ The CEO dynamically determines task ownership based on the following matrix:
 | Gulf Arabic Dialect Audit / Localization QA | Marketing / Design | CMO | Copywriter / Scriptwriter / UX Writer *(`audit-gulf-arabic`)* |
 | Brand Logo Direction & Identity Pack | Design / Marketing | Design Director | Visual Design Specialist + Brand Strategist *(`logo`)* |
 | AI Image Prompts & Character/Location/Product Sheets | Design | Design Director | Visual Design Specialist *(`nano-banana`, `*-sheet`, `*-sheet-image` → `image-generator`)* |
-| AI-Video Storyboard & Gemini Omni Video Prompts | Design / Marketing | Design Director | Video & Motion Director *(`storyboard`, `omni`)* |
+| AI-Video Storyboard & Gemini Omni Video Prompts | Design / Marketing | Design Director | Video & Motion Director *(`ai-video-pipeline`, `storyboard`, `omni`)* |
 | Idea / Plan Stress-Testing (`/grill-me`) | Product / Executive | CPO | Product Manager / Requirements Engineer / Strategic Planning Advisor *(`grilling`)* |
 | Accessibility Audit | Design / QA | Design Director | Accessibility Specialist |
 | Brand / Copy / Social Post | Marketing | CMO | Copywriter / Content Marketing Specialist |

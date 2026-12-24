@@ -46,7 +46,7 @@ Image models tend to turn "character sheets" into cartoons or drift away from th
 Every prompt you generate **MUST** enforce these standards unless the user explicitly overrides them:
 
 1. **Layout & Views (Single Composite Image):**
-   - **Default (Standard Multi-Angle Sheet):** Request a single composite reference sheet showing the exact same character in **front view (neutral expression)**, **three-quarter view**, and **side profile**, **full-body standing pose** to lock proportions and height, plus **2–3 subtle natural facial expressions** (neutral, soft smile).
+   - **Default (Standard Multi-Angle Sheet):** Request a single composite reference sheet showing the exact same character in **front view (neutral expression)**, **three-quarter view**, **side profile**, and **back view** in a **full-body standing pose** to lock proportions, height, and back details, plus **2–3 subtle natural facial expressions** (neutral, soft smile).
    - **Alternative (3×3 Model Sheet Grid):** If the user asks for a brand/commercial/pose sheet or a 3×3 grid, request a **3×3 grid (9 panels)** of the exact same character in varied natural poses, angles, and expressions tailored to the requested brand or activity.
 2. **Background:**
    - Must be **plain, solid, and completely uncluttered** to prevent scenery copying.

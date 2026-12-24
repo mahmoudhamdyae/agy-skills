@@ -46,7 +46,7 @@ Adapt your internal image generation instructions based on what the user provide
 Every generated Character Sheet image **MUST** follow these standards unless the user explicitly requests otherwise:
 
 1. **Layout & Views (Single Composite Image):**
-   - **Default (Standard Multi-Angle Sheet):** Generate one composite reference sheet showing the exact same character in **front view (neutral expression)**, **three-quarter view**, and **side profile**, **full-body standing pose** to lock proportions and height, plus **2–3 subtle facial expressions** (neutral, soft smile).
+   - **Default (Standard Multi-Angle Sheet):** Generate one composite reference sheet showing the exact same character in **front view (neutral expression)**, **three-quarter view**, **side profile**, and **back view** in a **full-body standing pose** to lock proportions, height, and back details, plus **2–3 subtle facial expressions** (neutral, soft smile).
    - **Alternative (3×3 Model Sheet Grid):** If the user asks for a brand/commercial/pose sheet or a 3×3 grid, generate a **3×3 grid (9 panels)** of the exact same character in varied natural poses, angles, and expressions tailored to the requested brand or activity.
 2. **Background:**
    - Must be **plain, solid, and completely uncluttered** to prevent scenery copying.
