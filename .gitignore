@@ -9,6 +9,8 @@ Thumbs.db
 # Local config & session state
 config.json
 projects/
+.remote_plugin_sync_state.lock
+remote_plugin_sync_state.json
 
 # Build artifacts & caches
 __pycache__/
@@ -34,3 +36,4 @@ service-account*.json
 client_secret*.json
 token.json
 auth.json
+plugins/*/remote_auth.json
