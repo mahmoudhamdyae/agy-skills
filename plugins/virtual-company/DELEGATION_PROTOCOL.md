@@ -31,6 +31,7 @@ The CEO dynamically determines task ownership based on the following matrix:
 | Primary-Source / Social / YouTube Research | Marketing / Product | CMO / CPO | Market Research Analyst / Social Media Manager *(`research` + optional `agent-reach`)* |
 | PRD / Feature Specification | Product | CPO | Product Manager / Requirements Engineer |
 | User Journey / Wireframing | Design | Design Director | UX Designer / UI Designer |
+| UX Writing / Microcopy / Arabic & English UI Copy | Design | Design Director | UX Writer *(`tajrba-ux-writing` default + `ux-writing` i18n + `audit-gulf-arabic` when Gulf)* |
 | Distinctive Web UI / Landing Page / Redesign | Design / Engineering | Design Director / CTO | UI Designer / Frontend Developer *(`frontend-design`)* |
 | Stickman / Whiteboard / Faceless Video | Design / Marketing | Design Director | Video & Motion Director *(`directing-stickman-videos`)* |
 | Video Editing / Reels / Shorts / Motion Graphics | Design / Marketing | Design Director | Video & Motion Director *(`video-editor-motion-graphics-director`)* |

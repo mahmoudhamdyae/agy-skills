@@ -50,6 +50,7 @@ Expected Deliverable: <Deliverable description>
    - Starting a large multi-module build from vision → `project-breakdown`
    - Hard-to-reverse technical/architecture decisions → `architecture-decision-record`
    - Designing UI/UX systems, HTML prototypes, and WCAG 2.2 AA tokens → `design`
+   - **Default UX Writing & UI Copy (Arabic & English — auto-triggers whenever writing/reviewing buttons, CTAs, labels, errors, notifications, confirmations, empty states, forms, links, onboarding, tooltips, voice & tone, or AI copy)** → `ux-writer` using `tajrba-ux-writing` (`/Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/tajrba-ux-writing/SKILL.md`, reading `references/arabic-ux-writing.md` first for any Arabic copy/request); pair with `ux-writing` for Flutter `.arb`/Web i18n/ICU checks and `audit-gulf-arabic` for Gulf Arabic dialect QA.
    - Distinctive new web UIs, landing pages, brand/marketing pages, or visual redesigns → `frontend-design` (`/Users/mahmoudhamdyae/.agents/skills/frontend-design/SKILL.md`) *(existing repo design systems & `AGENTS.md` always take precedence)*
    - Stickman/whiteboard animated MP4 videos → `video-motion-director` using `directing-stickman-videos` (`/Users/mahmoudhamdyae/.gemini/config/skills/directing-stickman-videos/SKILL.md`)
    - Editing talking-head/screen-recording/voice-only media into Reels/Shorts/Long-form motion graphics → `video-motion-director` using `video-editor-motion-graphics-director` (`/Users/mahmoudhamdyae/.gemini/config/skills/video-editor-motion-graphics-director/SKILL.md`)

@@ -27,6 +27,7 @@ Apply automatically inside Company Mode when the task matches:
 - `project-breakdown` — Vision → dependency graph of parallel work chunks.
 - `architecture-decision-record` — MADR decision records under `docs/decisions/`.
 - `design` — 3-phase UI design workflow (interview → 3 directions → HTML + WCAG 2.2 AA tokens).
+- `tajrba-ux-writing` — **Default** Arabic & English UX writing skill (buttons, errors, notifications, confirmations, empty states, forms, onboarding, voice & tone, AI copy; loads `references/arabic-ux-writing.md` for Arabic). Auto-routed to `ux-writer`, paired with `ux-writing` for platform i18n/ARB/ICU checks and `audit-gulf-arabic` for Gulf dialect QA.
 - `frontend-design` — Distinctive web aesthetic direction & DFII >= 8 for new sites/landing pages/redesigns (repo design systems win).
 - `directing-stickman-videos` — Stickman/whiteboard animated MP4 production (routed to `video-motion-director`).
 - `video-editor-motion-graphics-director` — Talking-head/screen-recording/audio-only Reels, Shorts & Long-form motion graphics (routed to `video-motion-director`).
