@@ -1,3 +1,6 @@
 [submodule "egm"]
 	path = plugins/egm
 	url = https://github.com/google/elephant-goldfish-model.git
+[submodule "superpowers"]
+	path = plugins/superpowers
+	url = https://github.com/obra/superpowers.git
