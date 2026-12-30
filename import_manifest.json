@@ -17,6 +17,14 @@
         "skills",
         "commands"
       ]
+    },
+    {
+      "name": "superpowers",
+      "source": "antigravity",
+      "importedAt": "2026-12-30T11:48:51Z",
+      "components": [
+        "skills"
+      ]
     }
   ]
 }

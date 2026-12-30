@@ -2,28 +2,28 @@
   "binaries": {
     "gslides": {
       "darwin_arm64": {
-        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/999922155/darwin_arm64/gslides",
-        "sha256": "0046c36daac9790da110aa033db7a3898c3d5b9886b7daf4ed95899162742724"
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/darwin_arm64/gslides",
+        "sha256": "90e0fc657caab21c19878c0842151189eacabb6b499422ccfc75fe7b40d88753"
       },
       "darwin_amd64": {
-        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/999922155/darwin_x86_64/gslides",
-        "sha256": "2c5977af1ae84eeaa7520abdf84994b5c6a9cab7a25ac4260263ad467cc0e221"
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/darwin_x86_64/gslides",
+        "sha256": "8cd1edfc191139c3b661b333fe505ef7d4d061557939c14c550dc008b44e39f3"
       },
       "linux_amd64": {
-        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/999922155/linux_x86_64/gslides",
-        "sha256": "afa28602558fb19e62abd3d95839d93aab68764fc24e370be5ccbe24e26ce14b"
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/linux_x86_64/gslides",
+        "sha256": "a395418a46adca9e268370b4cfc5d659e79a6008252ddd5fe925a347a110b867"
       },
       "linux_arm64": {
-        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/999922155/linux_arm64/gslides",
-        "sha256": "ca9a75d4bbdfe4a618a62f73cfe738f1489d7a15c15b75ca67112047098148ee"
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/linux_arm64/gslides",
+        "sha256": "7ff1e07d1e39c31fdeaa8e926ec72e1ce75016fc98c6000f336204ab4d172a86"
       },
       "windows_amd64": {
-        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/999922155/windows_x86_64/gslides",
-        "sha256": "a2739881ab0608d94ea669298b8bab2c85aba8fbe47d199b94dfe2c55a5346b1"
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/windows_x86_64/gslides",
+        "sha256": "7e85feef97cbc7ac909e9a568772d7a4fc27f5b7aa5bd14b4a491345bb3f0fe3"
       },
       "windows_arm64": {
-        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/999922155/windows_arm64/gslides",
-        "sha256": "ee7d2d4f119d9f97339cf630920de18bc55b2077e0ea53207620f0855a45bd43"
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/windows_arm64/gslides",
+        "sha256": "77ddda58782bdbefe6faed2f86b6d0ab037bb0f3b4233bcdbad30973eef8ee8f"
       }
     }
   }
