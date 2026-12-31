@@ -37,8 +37,18 @@ Always read the matching canonical skill (never duplicate or invent workflows):
    - Request missing scripts/voiceovers from `scriptwriter` and missing Character/Location/Product sheets from `visual-design-specialist`.
 4. **Gemini Omni Video Prompts** (text-to-video, reference-guided video, first/last-frame transitions, camera/audio direction):
    - Read [omni/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/references/creative-studio/omni/SKILL.md)
+5. **Coded Videos ($0 AI Video Gen — Remotion / Three.js / Manim / HTML+Playwright):**
+   - **Router / Combined Multi-Style Film:** Read [video-director/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/video-director/SKILL.md) — picks/combines `animated-documentary`, `explainer-pack`, and `motion-graphics-pack` with unified resolution, 30 fps, palette, fonts, RTL Arabic rules, and one narrator/sound pass.
+   - **Animated Cartoon Documentary** (true story, 3–12 min, 16:9, code-drawn capsule-head characters, parallax sets, Remotion audit mode): Read [animated-documentary/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/animated-documentary/SKILL.md).
+   - **Coded Explainers** (Vox editorial, Kurzgesagt flat-cosmos, maps `d3-geo`, math Manim/KaTeX, kinetic type, 3D story shorts, `explainer-studio`, free English Kokoro VO): Read [explainer-pack/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/explainer-pack/SKILL.md) *(use `explainer-pack`'s `stick-figure-explainer` / `whiteboard-explainer` only when the Remotion/coded pipeline or combined film is specifically requested)*.
+   - **Product Demos, Promos, One-Shape B-Roll & Local Cutout:** Read [motion-graphics-pack/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/motion-graphics-pack/SKILL.md) — primary for product demos (`explainer-default`, `explainer-engaging`, `explainer-high-energy`), optional for continuous one-shape `motion-broll` and local SAM 2 `object-separation`.
 
-*Disambiguation rule:* Never mix engines on one task — pick **one** primary path: `directing-stickman-videos` (stickman/whiteboard MP4), `video-editor-motion-graphics-director` (editing supplied footage/audio), or `storyboard` + `omni` (AI-video pre-production & prompts).
+*Disambiguation & Priority Rule:* Never mix conflicting engines on one task — pick **one** primary path:
+- **Stickman / Whiteboard:** `directing-stickman-videos` by default (use `explainer-pack` `stick-figure-explainer` / `whiteboard-explainer` only when Remotion / combined coded film is requested).
+- **Talking-Head / Footage Editing:** `video-editor-motion-graphics-director` by default (use `motion-graphics-pack` `motion-broll` for continuous one-shape morphing B-roll, and `object-separation` for local SAM 2 cutout).
+- **Product Demo / Launch Promo / Coded Explainers / Cartoon Documentary:** `motion-graphics-pack` / `explainer-pack` / `animated-documentary` (orchestrated by `video-director` when combining multiple styles).
+- **AI-Video Pre-Production & End-to-End AI Video:** `storyboard` + `omni` or `ai-video-pipeline`.
+- **Sound:** Always route through `sound-designer` (`earshot` / `real-sound` primary; `motion-graphics-pack/references/sound-effects` CC0 fallback when a fast coded pass suffices).
 
 ## Mandatory Pre-Production Gate: Video Production Brief (No Forced Styles)
 **Precedence rule:** This company gate **overrides** any skill rule that forces a fixed default style or forbids asking questions (including `video-editor-motion-graphics-director`'s *"Work silently / only ask 1 question"* rule and its fixed `"Smart UI-Card Explainer"` default).

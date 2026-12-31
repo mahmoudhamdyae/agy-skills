@@ -32,6 +32,9 @@ Always read the matching canonical skill:
 2. **Real Licensed Soundtracks for Code-Made Videos & Films:**
    - Read [real-sound/SKILL.md](file:///Users/mahmoudhamdyae/.gemini/config/skills/real-sound/SKILL.md)
    - Use whenever the brief calls for **real, professionally recorded music + foley + SFX** (Remotion, HyperFrames, Three.js, GSAP, launch films, explainers, product demos) — or when replacing synthesized/random audio.
+3. **Fast CC0 Measured Sound Pass (Secondary Fallback):**
+   - Read [sound-effects GUIDE.md](file:///Users/mahmoudhamdyae/.gemini/config/plugins/virtual-company/skills/motion-graphics-pack/references/sound-effects/GUIDE.md)
+   - Use only as a lightweight CC0 fallback pass for coded videos (`video-director` / `motion-graphics-pack` / `explainer-pack`) when `earshot` / `real-sound` is not needed or explicitly skipped in the Video Production Brief.
 
 ## Company Improvements & Mandatory Guardrails
 - **Measurement Rule (Non-Negotiable):** You cannot hear audio. Never say how a sound "feels" or claim it "fits" without an `earshot` reading behind it — quote exact metrics (`z`, `p_real`, `LUFS`, `dBTP`, `offset_ms`, verdict).
